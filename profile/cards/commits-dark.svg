@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="278" viewBox="0 0 900 278" role="img" aria-label="Recent Commits">
+  <title>Recent Commits</title>
+  <defs>
+    <linearGradient id="amberSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes streakFlash {
+      0%, 82%, 100% { filter: brightness(1); }
+      90% { filter: brightness(1.38); }
+    }
+    @keyframes sweep {
+      0% { transform: translateX(-120%); }
+      100% { transform: translateX(220%); }
+    }
+    @keyframes blink {
+      0%, 48% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    .streak-cell { animation: streakFlash 4.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .blink, .streak-cell, .sweep { animation: none !important; }
+    }
+    
+  </style>
+  
+  <rect x="0.5" y="0.5" width="899" height="277" rx="14" fill="#18130E" stroke="#46331D" stroke-width="1"/>
+  
+    <text x="30" y="34" font-size="12" font-weight="700" fill="#F59E0B">01 // ACTIVITY</text>
+    <text x="158" y="34" font-size="12" fill="#C8B296">$ git log --all --graph -n 5</text>
+    <line x1="30" y1="48" x2="870" y2="48" stroke="#46331D" stroke-width="1"/>
+    
+      <line x1="42" y1="86" x2="42" y2="108" stroke="#7A4E1A" stroke-width="1.6"/>
+      <circle cx="42" cy="78" r="5.2" fill="#FCD34D" class="pulse"/>
+      <text x="60" y="82" font-size="12" font-weight="700" fill="#F59E0B">a9c41f2</text>
+      <rect x="122" y="68" width="129.6" height="18" rx="4" fill="#2E2112" stroke="#46331D" stroke-width="1"/>
+      <text x="130" y="81" font-size="10.8" fill="#FCD34D">mail360-api/main</text>
+      <text x="316" y="82" font-size="12.2" fill="#FFF9F0">feat: add retry policy for outbound mail worker</text>
+      <text x="870" y="82" text-anchor="end" font-size="10.6" fill="#967C5E">2026-12-22 10:15 GMT+7</text>
+    
+      <line x1="42" y1="124" x2="42" y2="146" stroke="#7A4E1A" stroke-width="1.6"/>
+      <circle cx="42" cy="116" r="4" fill="#F59E0B" />
+      <text x="60" y="120" font-size="12" font-weight="700" fill="#F59E0B">7e12b08</text>
+      <rect x="122" y="106" width="129.6" height="18" rx="4" fill="#2E2112" stroke="#46331D" stroke-width="1"/>
+      <text x="130" y="119" font-size="10.8" fill="#FCD34D">mail360-api/main</text>
+      <text x="316" y="120" font-size="12.2" fill="#FFF9F0">refactor: extract JWT token service to infrastructu…</text>
+      <text x="870" y="120" text-anchor="end" font-size="10.6" fill="#967C5E">2026-12-21 21:42 GMT+7</text>
+    
+      <line x1="42" y1="162" x2="42" y2="184" stroke="#7A4E1A" stroke-width="1.6"/>
+      <circle cx="42" cy="154" r="4" fill="#F59E0B" />
+      <text x="60" y="158" font-size="12" font-weight="700" fill="#F59E0B">3d8f5c1</text>
+      <rect x="122" y="144" width="144" height="18" rx="4" fill="#2E2112" stroke="#46331D" stroke-width="1"/>
+      <text x="130" y="157" font-size="10.8" fill="#FCD34D">orderflow-hub/main</text>
+      <text x="316" y="158" font-size="12.2" fill="#FFF9F0">feat: implement paging &amp; filtering for order list q…</text>
+      <text x="870" y="158" text-anchor="end" font-size="10.6" fill="#967C5E">2026-12-20 16:08 GMT+7</text>
+    
+      <line x1="42" y1="200" x2="42" y2="222" stroke="#7A4E1A" stroke-width="1.6"/>
+      <circle cx="42" cy="192" r="4" fill="#F59E0B" />
+      <text x="60" y="196" font-size="12" font-weight="700" fill="#F59E0B">c209e4a</text>
+      <rect x="122" y="182" width="136.8" height="18" rx="4" fill="#2E2112" stroke="#46331D" stroke-width="1"/>
+      <text x="130" y="195" font-size="10.8" fill="#FCD34D">orderflow-hub/dev</text>
+      <text x="316" y="196" font-size="12.2" fill="#FFF9F0">test: add unit tests for stock reservation handler</text>
+      <text x="870" y="196" text-anchor="end" font-size="10.6" fill="#967C5E">2026-12-19 14:30 GMT+7</text>
+    
+      
+      <circle cx="42" cy="230" r="4" fill="#F59E0B" />
+      <text x="60" y="234" font-size="12" font-weight="700" fill="#F59E0B">91b6a3d</text>
+      <rect x="122" y="220" width="136.8" height="18" rx="4" fill="#2E2112" stroke="#46331D" stroke-width="1"/>
+      <text x="130" y="233" font-size="10.8" fill="#FCD34D">N-Truong2000/main</text>
+      <text x="316" y="234" font-size="12.2" fill="#FFF9F0">chore: configure amber-orange pixel profile theme</text>
+      <text x="870" y="234" text-anchor="end" font-size="10.6" fill="#967C5E">2026-12-18 09:20 GMT+7</text>
+    
+  
+</svg>

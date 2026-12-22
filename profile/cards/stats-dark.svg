@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="224" viewBox="0 0 442 224" role="img" aria-label="GitHub Stats">
+  <title>GitHub Stats</title>
+  <defs>
+    <linearGradient id="amberSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes streakFlash {
+      0%, 82%, 100% { filter: brightness(1); }
+      90% { filter: brightness(1.38); }
+    }
+    @keyframes sweep {
+      0% { transform: translateX(-120%); }
+      100% { transform: translateX(220%); }
+    }
+    @keyframes blink {
+      0%, 48% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    .streak-cell { animation: streakFlash 4.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .blink, .streak-cell, .sweep { animation: none !important; }
+    }
+    
+  </style>
+  
+  <rect x="0.5" y="0.5" width="441" height="223" rx="14" fill="#18130E" stroke="#46331D" stroke-width="1"/>
+  
+    <text x="28" y="34" font-size="12" font-weight="700" fill="#F59E0B">03 // STATS</text>
+    <text x="414" y="34" text-anchor="end" font-size="10.8" fill="#967C5E">log-scale</text>
+    <line x1="28" y1="48" x2="414" y2="48" stroke="#46331D" stroke-width="1"/>
+    
+      <text x="28" y="76" font-size="12" fill="#C8B296">Commits</text>
+      <rect x="132" y="66" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="154" y="66" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="176" y="66" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="198" y="66" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="220" y="66" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="242" y="66" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="264" y="66" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="286" y="66" width="16" height="12" rx="2.5" fill="#FCD34D"/><rect x="308" y="66" width="16" height="12" rx="2.5" fill="#FCD34D"/><rect x="330" y="66" width="16" height="12" rx="2.5" fill="#2A2016"/>
+      <text x="414" y="76" text-anchor="end" font-size="12.5" font-weight="700" fill="#FFF9F0">148</text>
+    
+      <text x="28" y="104" font-size="12" fill="#C8B296">PRs</text>
+      <rect x="132" y="94" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="154" y="94" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="176" y="94" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="198" y="94" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="220" y="94" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="242" y="94" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="264" y="94" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="286" y="94" width="16" height="12" rx="2.5" fill="#FCD34D"/><rect x="308" y="94" width="16" height="12" rx="2.5" fill="#2A2016"/><rect x="330" y="94" width="16" height="12" rx="2.5" fill="#2A2016"/>
+      <text x="414" y="104" text-anchor="end" font-size="12.5" font-weight="700" fill="#FFF9F0">19</text>
+    
+      <text x="28" y="132" font-size="12" fill="#C8B296">Issues</text>
+      <rect x="132" y="122" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="154" y="122" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="176" y="122" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="198" y="122" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="220" y="122" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="242" y="122" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="264" y="122" width="16" height="12" rx="2.5" fill="#2A2016"/><rect x="286" y="122" width="16" height="12" rx="2.5" fill="#2A2016"/><rect x="308" y="122" width="16" height="12" rx="2.5" fill="#2A2016"/><rect x="330" y="122" width="16" height="12" rx="2.5" fill="#2A2016"/>
+      <text x="414" y="132" text-anchor="end" font-size="12.5" font-weight="700" fill="#FFF9F0">8</text>
+    
+      <text x="28" y="160" font-size="12" fill="#C8B296">Stars</text>
+      <rect x="132" y="150" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="154" y="150" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="176" y="150" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="198" y="150" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="220" y="150" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="242" y="150" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="264" y="150" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="286" y="150" width="16" height="12" rx="2.5" fill="#2A2016"/><rect x="308" y="150" width="16" height="12" rx="2.5" fill="#2A2016"/><rect x="330" y="150" width="16" height="12" rx="2.5" fill="#2A2016"/>
+      <text x="414" y="160" text-anchor="end" font-size="12.5" font-weight="700" fill="#FFF9F0">14</text>
+    
+      <text x="28" y="188" font-size="12" fill="#C8B296">Repos</text>
+      <rect x="132" y="178" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="154" y="178" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="176" y="178" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="198" y="178" width="16" height="12" rx="2.5" fill="#A85F12"/><rect x="220" y="178" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="242" y="178" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="264" y="178" width="16" height="12" rx="2.5" fill="#F59E0B"/><rect x="286" y="178" width="16" height="12" rx="2.5" fill="#2A2016"/><rect x="308" y="178" width="16" height="12" rx="2.5" fill="#2A2016"/><rect x="330" y="178" width="16" height="12" rx="2.5" fill="#2A2016"/>
+      <text x="414" y="188" text-anchor="end" font-size="12.5" font-weight="700" fill="#FFF9F0">12</text>
+    
+  
+</svg>

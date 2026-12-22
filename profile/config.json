@@ -1,0 +1,54 @@
+{
+  "username": "N-Truong2000",
+  "displayName": "Troy Tran",
+  "bannerText": "TROY TRAN",
+  "role": ".NET Developer · Junior",
+  "bio": "Building clean APIs & reliable backend systems with C# and ASP.NET Core.",
+  "location": "Vietnam",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "portfolioUrl": "https://github.com/N-Truong2000",
+  "stack": [
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "SQL Server", "icon": "sql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "title": "Mail360 API",
+      "tag": "ASP.NET CORE",
+      "summary": "RESTful backend for email workflow automation, JWT auth, background queues, and audit logs.",
+      "tech": ["C#", ".NET 8", "EF Core", "PostgreSQL"],
+      "primaryAction": {
+        "label": "Source",
+        "url": "https://github.com/N-Truong2000"
+      },
+      "secondaryAction": {
+        "label": "Docs",
+        "url": "https://github.com/N-Truong2000"
+      }
+    },
+    {
+      "title": "OrderFlow Hub",
+      "tag": "MINI ERP",
+      "summary": "Lightweight order & inventory management service using Clean Architecture and CQRS.",
+      "tech": [".NET", "MediatR", "SQL Server", "Docker"],
+      "primaryAction": {
+        "label": "Source",
+        "url": "https://github.com/N-Truong2000"
+      },
+      "secondaryAction": {
+        "label": "Demo",
+        "url": "https://github.com/N-Truong2000"
+      }
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/N-Truong2000" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/" },
+    { "label": "Email", "icon": "mail", "url": "mailto:your-email@example.com" },
+    { "label": "Portfolio", "icon": "globe", "url": "https://github.com/N-Truong2000" }
+  ]
+}

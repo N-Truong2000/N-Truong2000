@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-12-22T04:45:00.000Z",
+  "source": "sample",
+  "stats": {
+    "commits": 148,
+    "prs": 19,
+    "issues": 8,
+    "stars": 14,
+    "repos": 12
+  },
+  "languages": [
+    { "name": "C#", "percent": 58 },
+    { "name": "SQL", "percent": 16 },
+    { "name": "TypeScript", "percent": 11 },
+    { "name": "Dockerfile", "percent": 6 },
+    { "name": "HTML/CSS", "percent": 5 },
+    { "name": "Other", "percent": 4 }
+  ],
+  "commits": [
+    {
+      "sha": "a9c41f2",
+      "repo": "mail360-api",
+      "branch": "main",
+      "date": "2026-12-22 10:15 GMT+7",
+      "message": "feat: add retry policy for outbound mail worker"
+    },
+    {
+      "sha": "7e12b08",
+      "repo": "mail360-api",
+      "branch": "main",
+      "date": "2026-12-21 21:42 GMT+7",
+      "message": "refactor: extract JWT token service to infrastructure layer"
+    },
+    {
+      "sha": "3d8f5c1",
+      "repo": "orderflow-hub",
+      "branch": "main",
+      "date": "2026-12-20 16:08 GMT+7",
+      "message": "feat: implement paging & filtering for order list query"
+    },
+    {
+      "sha": "c209e4a",
+      "repo": "orderflow-hub",
+      "branch": "dev",
+      "date": "2026-12-19 14:30 GMT+7",
+      "message": "test: add unit tests for stock reservation handler"
+    },
+    {
+      "sha": "91b6a3d",
+      "repo": "N-Truong2000",
+      "branch": "main",
+      "date": "2026-12-18 09:20 GMT+7",
+      "message": "chore: configure amber-orange pixel profile theme"
+    }
+  ],
+  "contributions": {
+    "total": 312,
+    "currentStreak": 5,
+    "longestStreak": 18,
+    "weeks": []
+  }
+}

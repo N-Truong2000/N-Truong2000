@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="56" viewBox="0 0 212 56" role="img" aria-label="GitHub">
+  <title>GitHub</title>
+  <defs>
+    <linearGradient id="amberSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes streakFlash {
+      0%, 82%, 100% { filter: brightness(1); }
+      90% { filter: brightness(1.38); }
+    }
+    @keyframes sweep {
+      0% { transform: translateX(-120%); }
+      100% { transform: translateX(220%); }
+    }
+    @keyframes blink {
+      0%, 48% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    .streak-cell { animation: streakFlash 4.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .blink, .streak-cell, .sweep { animation: none !important; }
+    }
+    
+  </style>
+  
+  <rect x="0.5" y="0.5" width="211" height="55" rx="12" fill="#18130E" stroke="#46331D" stroke-width="1"/>
+  
+    <g transform="translate(25 17) scale(0.9166666666666666)">
+      <path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.47.09.64-.2.64-.45v-1.7c-2.62.57-3.17-1.12-3.17-1.12-.43-1.08-1.04-1.37-1.04-1.37-.85-.58.06-.57.06-.57.94.07 1.44.97 1.44.97.84 1.43 2.2 1.02 2.74.78.08-.6.33-1.02.6-1.25-2.09-.24-4.29-1.05-4.29-4.66 0-1.03.37-1.87.97-2.53-.1-.24-.42-1.2.09-2.5 0 0 .79-.25 2.6.97a9 9 0 0 1 4.74 0c1.8-1.22 2.6-.97 2.6-.97.51 1.3.19 2.26.09 2.5.6.66.97 1.5.97 2.53 0 3.62-2.2 4.42-4.3 4.65.34.29.64.86.64 1.74v2.58c0 .25.17.55.65.45A9.5 9.5 0 0 0 12 2.5z" fill="#F59E0B"/>
+    </g>
+    <text x="60" y="32" font-size="13" font-weight="700" fill="#FFF9F0">GitHub</text>
+    <g transform="translate(179 21) scale(0.5833333333333334)">
+      <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="#967C5E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+</svg>

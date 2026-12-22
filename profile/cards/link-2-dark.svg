@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="56" viewBox="0 0 212 56" role="img" aria-label="LinkedIn">
+  <title>LinkedIn</title>
+  <defs>
+    <linearGradient id="amberSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes streakFlash {
+      0%, 82%, 100% { filter: brightness(1); }
+      90% { filter: brightness(1.38); }
+    }
+    @keyframes sweep {
+      0% { transform: translateX(-120%); }
+      100% { transform: translateX(220%); }
+    }
+    @keyframes blink {
+      0%, 48% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    .streak-cell { animation: streakFlash 4.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .blink, .streak-cell, .sweep { animation: none !important; }
+    }
+    
+  </style>
+  
+  <rect x="0.5" y="0.5" width="211" height="55" rx="12" fill="#18130E" stroke="#46331D" stroke-width="1"/>
+  
+    <g transform="translate(25 17) scale(0.9166666666666666)">
+      <rect x="3" y="3" width="18" height="18" rx="3.5" fill="none" stroke="#F59E0B" stroke-width="1.8"/>
+      <circle cx="8" cy="8.5" r="1.2" fill="#F59E0B"/>
+      <path d="M8 11.2v5.3M12 16.5v-5.3M12 13c0-1.2 1-2 2.2-2s2 .8 2 2.1v3.4" fill="none" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <text x="60" y="32" font-size="13" font-weight="700" fill="#FFF9F0">LinkedIn</text>
+    <g transform="translate(179 21) scale(0.5833333333333334)">
+      <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="#967C5E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+</svg>
